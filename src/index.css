@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@layer base {
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: #faf6f1;
+    color: #2c1a0e;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #f0e6d8; }
+  ::-webkit-scrollbar-thumb { background: #c4956a; border-radius: 4px; }
+  ::selection { background: #e8c9a0; color: #2c1a0e; }
+}
+
+@layer components {
+  /* Buttons */
+  .btn-primary {
+    @apply bg-[#8b5e3c] text-[#fdf8f3] px-5 py-2.5 rounded-lg text-sm font-medium
+           hover:bg-[#6f4a2f] transition-colors duration-200 tracking-wide shadow-sm;
+  }
+  .btn-outline {
+    @apply border border-[#c4956a] text-[#8b5e3c] px-5 py-2.5 rounded-lg text-sm font-medium
+           hover:bg-[#f5e6d3] transition-colors duration-200 tracking-wide;
+  }
+
+  /* Typography */
+  .section-label {
+    @apply text-xs font-semibold tracking-[0.18em] uppercase text-[#c4956a] mb-2;
+  }
+  .section-title {
+    @apply text-2xl font-bold text-[#2c1a0e] mb-1 leading-tight;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white border border-[#e8d5c0] rounded-2xl p-5 shadow-sm;
+  }
+  .card-sm {
+    @apply bg-white border border-[#e8d5c0] rounded-xl p-4 shadow-sm;
+  }
+  .card-muted {
+    @apply bg-[#fdf6ee] border border-[#ecddc8] rounded-xl p-4;
+  }
+
+  /* Tags */
+  .tag {
+    @apply text-xs bg-[#f5e6d3] text-[#8b5e3c] border border-[#e8c9a0]
+           px-2.5 py-1 rounded-md font-medium;
+  }
+
+  /* Dashboard metric card */
+  .metric-card {
+    @apply bg-white border border-[#e8d5c0] rounded-2xl p-5 shadow-sm flex flex-col gap-1;
+  }
+}
